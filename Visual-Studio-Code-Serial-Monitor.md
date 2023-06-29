@@ -17,6 +17,7 @@ The Serial Monitor extension and the general embedded support for Visual Studio 
 
 ## Issues
 * [Windows 10 COM ports not showing in device manager](https://www.virtual-serial-port.org/articles/com-port-on-windows-10/)
+* [Fixing the Device Manager Error Code 45](https://www.makeuseof.com/windows-device-manager-error-45-fix/)
 
 ## Links
 
