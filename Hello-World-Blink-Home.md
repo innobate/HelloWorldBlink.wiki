@@ -1,9 +1,3 @@
-# Welcome to the HelloWorldBlink wiki!
-
-This program was created to help with testing if the Raspberry Pi Pico W is connected correctly and we are able to upload compiled code to the micro controller and recieve a message as output and the LED connected to Wifi blinks.
-
-Please note if this program is uploaded to a Raspberry Pi Pico controller without the onboard WiFi module, the LED will stay on.
-
 # Raspberry Pi Pico Wi-Fi LED Blink
 
 This is a simple C code for the Raspberry Pi Pico that initializes Wi-Fi using the CYW4343 Wi-Fi/BT chipset and blinks an LED on the board.
