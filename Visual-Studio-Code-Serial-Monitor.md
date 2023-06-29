@@ -1,0 +1,19 @@
+# Serial Monitor Extension
+The Serial Monitor extension provides a serial monitor to view output from as well as send messages to serial ports. This is often useful when testing or debugging programs on embedded devices.
+
+## Get Started
+To get started with this extension, you should open the Serial Monitor by completing the following steps:
+
+Open the Panel by clicking Terminal -> New Terminal.
+You should see the Serial Monitor terminal.
+
+### Short Cut Keys
+To start the serial monitor in Visual Studio Code go to the command palate Ctrl + Shift + P and enter “serial” then select Focus on Serial Monitor View. The serial monitor enumerates the available ports in the Port dop down box. You can set the baud rate and line ending mode in their own drop down boxes.
+
+
+## Documentation
+The Serial Monitor extension and the general embedded support for Visual Studio Code are documented [here](https://docs.microsoft.com/en-us/cpp/embedded/?view=msvc-170).
+
+## Links
+
+*  [Serial Monitor Extension on GitHub](https://github.com/microsoft/vscode-serial-monitor) 
