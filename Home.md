@@ -10,3 +10,5 @@ If the LED stays on then the Raspberry Pi Pico microcontroller you have connecte
 
 If it blinks, then it is most definitely a Raspberry Pi Pico W!
 
+Whichever Pico Board type you have, if the LED is lit or blinking, you will be sent a "Hello, world! I am blinking!" message to configure serial monitor's Port and Baud rate.
+
