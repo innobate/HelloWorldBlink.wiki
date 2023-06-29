@@ -20,6 +20,7 @@ You may get a USB device not recognized prompt or can not view the COM ports in 
 
 I would also suggest to not start tinkering around with your machine's registries etc, until you have tried different USB cables.  Not all USB cables are created equal.
 
+* [Get an official Raspberry Pi USB A/Male to Micro USB/Male cable.](https://github.com/innobate/HelloWorldBlink/wiki/My-computer-won't-detect-my-Raspberry-Pi-Pico)
 * [Windows 10 COM ports not showing in device manager](https://www.virtual-serial-port.org/articles/com-port-on-windows-10/)
 * [Fixing the Device Manager Error Code 45](https://www.makeuseof.com/windows-device-manager-error-45-fix/)
 
