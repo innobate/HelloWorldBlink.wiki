@@ -16,7 +16,7 @@ To start the serial monitor in Visual Studio Code go to the command palate Ctrl 
 The Serial Monitor extension and the general embedded support for Visual Studio Code are documented [here](https://docs.microsoft.com/en-us/cpp/embedded/?view=msvc-170).
 
 ## Issues
-You may get an USB device not recognized prompt or can not view the COM ports in device manager or Serial Monitor is not showing any ports when your Pi Pico is connected to windows.  The Raspberry Pi Pico W is no longer blinking you need to remedy it by following the instructions in these links.  I would suggest you first check device manager and select from the view menu to show hidden devices.
+You may get a USB device not recognized prompt or can not view the COM ports in device manager or Serial Monitor is not showing any ports when your Pi Pico is connected to windows.  The Raspberry Pi Pico W is no longer blinking you need to remedy it by following the instructions in these links.  I would suggest you first check device manager and select from the view menu to show hidden devices.
 
 * [Windows 10 COM ports not showing in device manager](https://www.virtual-serial-port.org/articles/com-port-on-windows-10/)
 * [Fixing the Device Manager Error Code 45](https://www.makeuseof.com/windows-device-manager-error-45-fix/)
