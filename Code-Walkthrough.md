@@ -1,4 +1,4 @@
-# Raspberry Pi Pico Wi-Fi LED Hello World Blink walkthrough
+# Raspberry Pi Pico Wi-Fi LED Hello World Blink
 
 This C code is a simple program for the Raspberry Pi Pico that initializes Wi-Fi using the CYW4343 Wi-Fi/BT chipset and blinks an LED on the board.
 
