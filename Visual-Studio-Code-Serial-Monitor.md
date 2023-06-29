@@ -2,6 +2,7 @@
 The Serial Monitor extension provides a serial monitor to view output from as well as send messages to serial ports. This is often useful when testing or debugging programs on embedded devices.
 
 ## Get Started
+### Via the VS Code UI
 To get started with this extension, you should open the Serial Monitor by completing the following steps:
 
 Open the Panel by clicking Terminal -> New Terminal.
