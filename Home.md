@@ -8,3 +8,5 @@ Please note if this program is uploaded to a Raspberry Pi Pico controller withou
 I needed a method to test if my Raspberry Pi Pico W was working correctly and also this approach helped me configure serial monitor within VS Code.
 If the LED stays on then the Raspberry Pi Pico microcontroller you have connected to is not a Raspberry Pi Pico W.
 
+If it blinks, then it is most definitely a Raspberry Pi Pico W!
+
