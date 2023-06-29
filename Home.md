@@ -14,7 +14,10 @@ Whichever Pico Board type you have, if the LED is lit or blinking, you will be s
 
 ## Further Learning Material
 [Raspberry Pi Pico Datasheet](https://datasheets.raspberrypi.org/pico/pico-datasheet.pdf)
+
 [RP2040 Datasheet](https://datasheets.raspberrypi.org/rp2040/rp2040-datasheet.pdf)
+
 [Getting Started with Raspberry Pi Pico](https://datasheets.raspberrypi.org/pico/getting-started-with-pico.pdf)
+
 [Raspberry Pi Pico C/C SDK](https://datasheets.raspberrypi.org/pico/raspberry-pi-pico-c-sdk.pdf)
 
