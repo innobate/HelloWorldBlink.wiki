@@ -15,6 +15,9 @@ To start the serial monitor in Visual Studio Code go to the command palate Ctrl 
 ## Documentation
 The Serial Monitor extension and the general embedded support for Visual Studio Code are documented [here](https://docs.microsoft.com/en-us/cpp/embedded/?view=msvc-170).
 
+## Issues
+* [Windows 10 COM ports not showing in device manager](https://www.virtual-serial-port.org/articles/com-port-on-windows-10/)
+
 ## Links
 
 *  [Serial Monitor Extension on GitHub](https://github.com/microsoft/vscode-serial-monitor) 
