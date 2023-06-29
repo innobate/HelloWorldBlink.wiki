@@ -45,7 +45,5 @@ To use this code, follow these steps:
 4. Build and flash the code onto your Raspberry Pi Pico board.
 5. When the code runs, it will initialize Wi-Fi and start blinking the LED on the board while printing a message.
 
-Make sure you have the necessary Wi-Fi and LED connections configured properly.
-
 That's it! You now have a basic program that initializes Wi-Fi and blinks an LED on the Raspberry Pi Pico board.
 
