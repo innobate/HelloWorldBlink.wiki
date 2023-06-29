@@ -4,3 +4,6 @@ This program was created to help with testing if the Raspberry Pi Pico W is conn
 
 Please note if this program is uploaded to a Raspberry Pi Pico controller without the onboard WiFi module, the LED will stay on.
 
+## Rationale
+I needed a method to test if my Raspberry Pi Pico W was working correctly and also this approach helped me configure serial monitor within VS Code.
+
