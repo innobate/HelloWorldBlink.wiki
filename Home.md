@@ -13,7 +13,9 @@ If it blinks, then it is most definitely a Raspberry Pi Pico W!
 Whichever Pico Board type you have, if the LED is lit or blinking, you will be sent a "Hello, world! I am blinking!" message to configure serial monitor's Port and Baud rate.
 
 ## The Difference Between The Default LED for Raspberry Pi Pico and Raspberry Pi Pico W
-The main difference between the Raspberry Pi Pico and the Raspberry Pi Pico W regarding the default LED is that on the original Raspberry Pi Pico, the on-board LED is connected to a pin on RP2040, while on the Raspberry Pi Pico W, the on-board LED is not connected to a pin on RP2040, but instead to a GPIO pin on the wireless chip. This means that the user-LED is now controlled by the wireless module on pin WL_GPIO0. On the original Pico this was GPIO25, which is now reserved for SPI communication with the wireless module. This difference will probably affect most users because the onboard LED is a convenient debugging tool/status indicator. 
+The main difference between the Raspberry Pi Pico and the Raspberry Pi Pico W regarding the default LED is that on the original Raspberry Pi Pico, the on-board LED is connected to a pin on RP2040, while on the Raspberry Pi Pico W, the on-board LED is not connected to a pin on RP2040, but instead to a GPIO pin on the wireless chip. 
+
+This means that the user-LED is now controlled by the wireless module on pin WL_GPIO0. On the original Pico this was GPIO25, which is now reserved for SPI communication with the wireless module. This difference will probably affect most users because the onboard LED is a convenient debugging tool/status indicator. 
 
 
 ## Further Learning Material
