@@ -1,0 +1,1 @@
+If you ran your Raspberry Pi Pico W for a very long time, the chances are that you would eventually notice that your program isn't running anymore.
