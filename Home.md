@@ -17,4 +17,9 @@ Whichever Pico Board type you have, if the LED is lit or blinking, you will be s
 * [RP2040 Datasheet](https://datasheets.raspberrypi.org/rp2040/rp2040-datasheet.pdf)
 * [Getting Started with Raspberry Pi Pico](https://datasheets.raspberrypi.org/pico/getting-started-with-pico.pdf)
 * [Raspberry Pi Pico C/C++ SDK](https://datasheets.raspberrypi.org/pico/raspberry-pi-pico-c-sdk.pdf)
+* [Hardware APIs](https://www.raspberrypi.com/documentation/pico-sdk/hardware.html)
+* [High Level APIs](https://www.raspberrypi.com/documentation/pico-sdk/high_level.html)
+* [Networking Libraries](https://www.raspberrypi.com/documentation/pico-sdk/networking.html)
+* [Tiny Usb Device](https://github.com/hathach/tinyusb)
+
 
