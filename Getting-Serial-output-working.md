@@ -40,4 +40,4 @@ target_link_libraries(hello_world_blink pico_stdlib pico_cyw43_arch_none)
 pico_add_extra_outputs(hello_world_blink)
 ```
 
-This should now enable the COM port to be detected by your operating system via the USB cable.
+This should now enable the COM port to be detected by your operating system via the USB cable.  You should now be able to use the Serial Monitor extension of Visual Studio Code to view the output produced by your Pi Pico device.
