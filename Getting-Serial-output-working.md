@@ -1,7 +1,43 @@
 You will need to add the following to your CMakeLists.txt file
 
-`#Enable serial output via USB and turn UART off`
+```c 
+#Enable serial output via USB and turn UART off
 
-`pico_enable_stdio_usb(hello_world_blink 1)`
-`pico_enable_stdio_uart(hello_world_blink 0)`
+pico_enable_stdio_usb(hello_world_blink 1)
+pico_enable_stdio_uart(hello_world_blink 0)
+```
 
+
+Your CMakeList.txt file should not be as follows:-
+
+```c 
+cmake_minimum_required(VERSION 3.13)
+# initialize the board settings, very important for Wifi
+set(PICO_BOARD pico_w)
+
+# initialize the SDK based on PICO_SDK_PATH
+# note: this must happen before project()
+include(pico_sdk_import.cmake)
+
+project(Hello_World_Blink)
+
+# initialize the Raspberry Pi Pico SDK
+pico_sdk_init()
+
+# rest of your project
+add_executable(hello_world_blink
+hello_world_blink.c
+)
+
+# Enable serial output via USB and turn UART off
+pico_enable_stdio_usb(hello_world_blink 1)
+pico_enable_stdio_uart(hello_world_blink 0)
+
+# Add pico_stdlib library which aggregates commonly used features
+target_link_libraries(hello_world_blink pico_stdlib pico_cyw43_arch_none)
+
+# create map/bin/hex/uf2 file in addition to ELF.
+pico_add_extra_outputs(hello_world_blink)
+```
+
+This should now enable the COM port to be detected by your operating system via the USB cable.
