@@ -24,3 +24,15 @@ The key features of Raspberry Pi Pico W are the following:
 ## Raspberry Pi Pico Vs Raspberry Pi Pico W
 
 The main difference between the **Pico** and **Pico W** is the inclusion of Infineon’s CYW43439 2.4-GHz Wi-Fi chip, which is responsible for WiFi and Bluetooth. Another major change is with the power section. The new Pico W uses the **RT6154A** from **Richtek** as the power regulator instead of the **RT6150B** in the original Pico design. The debug port also moved near the SoC to make space for the Wi-Fi antenna.
+
+## How to program the Pi Pico W?
+
+The new Pico W can be programmed using **C/C++** and **MicroPython**. You can use ****Thonny IDE**** for micro python programming. The Pico W board can also be programmed with the **Arduino IDE**. Our preference is to use Visual Studio Code.
+
+How to power Pi Pico W?
+
+To power the Pico W, you can either use the **USB port** or **VSYS pin**.
+
+* The simplest way is to use the USB port(5V). This 5V can also be accessed from the VBUS pin for external components.
+
+* Another way is to use the VSYS pin (1.8 V-5.5 V) which can be connected to a battery or other similar power source. This input voltage is then converted to a suitable 3.3 V by an onboard voltage regulator.
