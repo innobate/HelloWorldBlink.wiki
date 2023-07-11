@@ -23,4 +23,4 @@ The key features of Raspberry Pi Pico W are the following:
 
 ## Raspberry Pi Pico Vs Raspberry Pi Pico W
 
-The main difference between the **Pico** and **Pico W ** is the inclusion of Infineon’s CYW43439 2.4-GHz Wi-Fi chip, which is responsible for WiFi and Bluetooth. Another major change is with the power section. The new Pico W uses the **RT6154A** from **Richtek** as the power regulator instead of the **RT6150B** in the original Pico design. The debug port also moved near the SoC to make space for the Wi-Fi antenna.
+The main difference between the **Pico** and **Pico W** is the inclusion of Infineon’s CYW43439 2.4-GHz Wi-Fi chip, which is responsible for WiFi and Bluetooth. Another major change is with the power section. The new Pico W uses the **RT6154A** from **Richtek** as the power regulator instead of the **RT6150B** in the original Pico design. The debug port also moved near the SoC to make space for the Wi-Fi antenna.
