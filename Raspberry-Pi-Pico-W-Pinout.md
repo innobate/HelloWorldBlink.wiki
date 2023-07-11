@@ -1,5 +1,3 @@
-## The Raspberry Pi Pico W board layout
-
 ![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/a8d6d47d-01f6-48d6-a26d-fe9f6e4fb186)
 
 
