@@ -8,7 +8,7 @@ pico_enable_stdio_uart(hello_world_blink 0)
 ```
 
 
-Your CMakeList.txt file should not be as follows:-
+Your CMakeList.txt file should now be as follows:-
 
 ```c 
 cmake_minimum_required(VERSION 3.13)
