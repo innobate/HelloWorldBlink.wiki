@@ -36,3 +36,7 @@ To power the Pico W, you can either use the **USB port** or **VSYS pin**.
 * The simplest way is to use the USB port(5V). This 5V can also be accessed from the VBUS pin for external components.
 
 * Another way is to use the VSYS pin (1.8 V-5.5 V) which can be connected to a battery or other similar power source. This input voltage is then converted to a suitable 3.3 V by an onboard voltage regulator.
+
+## The board itself
+
+![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/b6223c33-16d9-4e50-81f8-1508b4568354)
