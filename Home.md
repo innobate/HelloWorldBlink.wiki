@@ -21,11 +21,6 @@ This means that the user-LED is now controlled by the wireless module on pin WL_
 
 ![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/a8d6d47d-01f6-48d6-a26d-fe9f6e4fb186)
 
-## The board itself
-
-![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/b6223c33-16d9-4e50-81f8-1508b4568354)
-
-
 
 ## Further Learning Material
 * [Raspberry Pi Pico Datasheet](https://datasheets.raspberrypi.org/pico/pico-datasheet.pdf)
