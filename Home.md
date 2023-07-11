@@ -17,6 +17,15 @@ The main difference between the Raspberry Pi Pico and the Raspberry Pi Pico W re
 
 This means that the user-LED is now controlled by the wireless module on pin WL_GPIO0. On the original Pico this was GPIO25, which is now reserved for SPI communication with the wireless module. This difference will probably affect most users because the onboard LED is a convenient debugging tool/status indicator. 
 
+## The Raspberry Pi Pico W board layout
+
+![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/a8d6d47d-01f6-48d6-a26d-fe9f6e4fb186)
+
+## The board itself
+
+![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/b6223c33-16d9-4e50-81f8-1508b4568354)
+
+
 
 ## Further Learning Material
 * [Raspberry Pi Pico Datasheet](https://datasheets.raspberrypi.org/pico/pico-datasheet.pdf)
