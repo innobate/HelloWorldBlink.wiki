@@ -46,3 +46,7 @@ This part contains an infinite loop that blinks the LED and prints a message. In
 
 That's the overall explanation of the provided C code. It initializes Wi-Fi using the CYW4343 chipset and blinks an LED on the Raspberry Pi Pico board while printing a message repeatedly.
 
+## The board itself
+
+![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/b6223c33-16d9-4e50-81f8-1508b4568354)
+
