@@ -40,3 +40,10 @@ To power the Pico W, you can either use the **USB port** or **VSYS pin**.
 ## The board itself
 
 ![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/b6223c33-16d9-4e50-81f8-1508b4568354)
+
+
+## Pi Pico W Dimensions
+The **Pico W** is a single-sided 51mm x 21mm x 1mm PCB with a micro-USB port overhanging the top edge, and dual castellated/through-hole pins around the two long edges. The onboard wireless antenna is located on the bottom edge. To avoid detuning the antenna, no material should intrude into this space. **Pico W** is designed to be usable as a surface-mount module as well as presenting a dual inline package (DIP) format, with the 40 main user pins on a 2.54mm (0.1") pitch grid with 1mm holes, compatible with Veroboard and breadboard. Pico W also has four 2.1mm drilled mounting holes to provide for mechanical fixing. Refer to the image below for more details.
+
+![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/f071f254-905c-4a57-89c4-c3abd1e2a640)
+
