@@ -29,7 +29,7 @@ The main difference between the **Pico** and **Pico W** is the inclusion of Infi
 
 The new Pico W can be programmed using **C/C++** and **MicroPython**. You can use ****Thonny IDE**** for micro python programming. The Pico W board can also be programmed with the **Arduino IDE**. Our preference is to use Visual Studio Code.
 
-How to power Pi Pico W?
+## How to power Pi Pico W?
 
 To power the Pico W, you can either use the **USB port** or **VSYS pin**.
 
