@@ -47,7 +47,7 @@ You should be able to view the assigned COM port via Device Manager:-
 
 The above image shows that the Pi Pico attached as COM3
 
-And now you should be able recieve data from the Pi Pico device on the COM3 port
+And now you should be able recieve data from the Pi Pico device on the COM3 port, you can do so with VS Code's [Serial-Monitor Extension](Visual-Studio-Code-Serial-Monitor)
 
 ![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/ac11e8e1-1e9e-45f5-acd2-60a552b9b800)
 
