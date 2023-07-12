@@ -51,4 +51,4 @@ And now you should be able recieve data from the Pi Pico device on the COM3 port
 
 ![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/ac11e8e1-1e9e-45f5-acd2-60a552b9b800)
 
-_Note: You com port maybe different from COM3 as your operating system may assign a different number._
+_Note: Your com port label maybe different from COM3 as your operating system may assign a different number._
