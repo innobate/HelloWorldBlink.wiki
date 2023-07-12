@@ -46,3 +46,9 @@ You should be able to view the assigned COM port via Device Manager:-
 ![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/c3d5f307-8fbc-4ff6-8428-ca88effd7b80)
 
 The above image shows that the Pi Pico attached as COM3
+
+And now you should be able recieve data from the Pi Pico device on the COM3 port
+
+![image](https://github.com/innobate/HelloWorldBlink/assets/63082479/ac11e8e1-1e9e-45f5-acd2-60a552b9b800)
+
+_Note: You com port maybe different from COM3 as your operating system may assign a different number._
